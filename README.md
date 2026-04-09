@@ -18,7 +18,7 @@ Unlike traditional sentiment analysis systems that rely only on text, this proje
 
 ## 🧠 Tech Stack
 - Python  
-- TensorFlow / PyTorch  
+- TensorFlow 
 - NumPy, Pandas  
 - NLP techniques (Tokenization, Embeddings)  
 - CNN for image feature extraction  
@@ -50,8 +50,6 @@ Unlike traditional sentiment analysis systems that rely only on text, this proje
 
 ---
 
-## 📷 Demo
-*(Add screenshots or sample outputs here)*
 
 ---
 
@@ -68,5 +66,10 @@ This system improves accuracy by combining **text + image**, making predictions 
 - Emotion detection systems  
 
 ---
+👤 Author
 
-## 📂 Project Structure
+Mohammad Yunus Mulla
+GitHub: https://github.com/yunus204
+
+LinkedIn: (https://www.linkedin.com/in/mohammad-yunus-b6576b288/)
+
