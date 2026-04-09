@@ -63,7 +63,23 @@ This system improves accuracy by combining **text + image**, making predictions 
 - Social media analysis  
 - Product review analysis  
 - Customer feedback systems  
-- Emotion detection systems  
+- Emotion detection systems
+
+  ----
+  
+---
+
+## ⚙️ Installation
+
+bash:
+git clone https://github.com/yunus204/Multimodal-sentiment-analysis.git
+cd Multimodal-sentiment-analysis
+pip install -r requirements.txt 
+
+
+----
+▶️ Usage
+python main.py
 
 ---
 👤 Author
