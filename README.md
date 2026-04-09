@@ -1,18 +1,72 @@
-# Sentiment Analysis System
+# 🎯 Multimodal Sentiment Analysis System
 
-A comprehensive sentiment analysis system that can analyze text and images to determine sentiment (Positive, Negative, Neutral).
+## 📌 Overview
+This project presents a **Multimodal Sentiment Analysis System** that combines **text and image data** to predict sentiment more accurately using deep learning techniques.
 
-## Features
+Unlike traditional sentiment analysis systems that rely only on text, this project leverages **multiple modalities** to capture richer context and improve prediction performance.
 
-- **Text Sentiment Analysis**: Analyze sentiment from text using both deep learning (RoBERTa) and rule-based (TextBlob) methods
-- **Batch Processing**: Analyze multiple texts at once from CSV files or manual input
-- **Image Sentiment Analysis**: Detect emotions from facial expressions in images
-- **Visual Dashboard**: Interactive charts and visualizations of analysis results
-- **Real-time Analysis**: Instant sentiment analysis with confidence scores
+---
 
-## Installation
+## 🚀 Features
+- 📝 Text-based sentiment analysis (NLP)
+- 🖼️ Image-based sentiment analysis (Computer Vision)
+- 🔗 Feature fusion of text and image representations
+- 🎯 Sentiment classification (Positive / Negative / Neutral)
+- 📊 Improved accuracy using multimodal learning
 
-1. Clone or download this project
-2. Install required packages:
-   ```bash
-   pip install -r requirements.txt
+---
+
+## 🧠 Tech Stack
+- Python  
+- TensorFlow / PyTorch  
+- NumPy, Pandas  
+- NLP techniques (Tokenization, Embeddings)  
+- CNN for image feature extraction  
+
+---
+
+## 🏗️ System Architecture
+
+1. **Text Processing**
+   - Data cleaning and preprocessing  
+   - Feature extraction using NLP models  
+
+2. **Image Processing**
+   - Image preprocessing  
+   - Feature extraction using CNN  
+
+3. **Fusion Layer**
+   - Combine text and image features  
+
+4. **Classification**
+   - Final sentiment prediction  
+
+---
+
+## 📊 Results
+- Improved performance compared to text-only models  
+- More robust sentiment predictions  
+- Better contextual understanding  
+
+---
+
+## 📷 Demo
+*(Add screenshots or sample outputs here)*
+
+---
+
+## 💡 Why Multimodal?
+Traditional sentiment analysis uses only text, which may miss important context.  
+This system improves accuracy by combining **text + image**, making predictions more reliable.
+
+---
+
+## 🌍 Applications
+- Social media analysis  
+- Product review analysis  
+- Customer feedback systems  
+- Emotion detection systems  
+
+---
+
+## 📂 Project Structure
